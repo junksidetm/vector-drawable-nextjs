@@ -1041,7 +1041,7 @@ button:not(:disabled):active {
 }
 
 .footer-container {
-  max-width: 80rem; /* 1280px, matching max-w-7xl of junksidetm.github.io */
+  max-width: 80rem; /* 1280px, matching max-w-7xl of mrdarksidetm.github.io */
   width: 100%;
   margin: 0 auto;
   display: flex;

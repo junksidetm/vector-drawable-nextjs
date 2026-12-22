@@ -451,7 +451,7 @@ export default function Home() {
 					<div className="vd-credits-bar">
 						<span>Original Engine & Design by <a href="https://github.com/seanghay" target="_blank" rel="noopener noreferrer">@seanghay</a></span>
 						<span>•</span>
-						<span>Enhanced by <a href="https://github.com/junksidetm" target="_blank" rel="noopener noreferrer">@junksidetm</a></span>
+						<span>Enhanced by <a href="https://github.com/junksidetm" target="_blank" rel="noopener noreferrer">@mrdarksidetm</a></span>
 					</div>
 
 					{/* GitHub Star Row */}
@@ -471,7 +471,7 @@ export default function Home() {
 							data-icon="octicon-star"
 							data-size="large"
 							data-show-count="true"
-							aria-label="Star junksidetm/vector-drawable-nextjs on GitHub"
+							aria-label="Star mrdarksidetm/vector-drawable-nextjs on GitHub"
 						>Star Fork</GitHubButton>
 					</div>
 				</div>
@@ -741,7 +741,7 @@ export default function Home() {
 								Engine by <a href="https://github.com/seanghay" target="_blank" rel="noopener noreferrer">@seanghay</a>
 							</span>
 							<span className="vd-credit-pill">
-								Enhanced by <a href="https://github.com/junksidetm" target="_blank" rel="noopener noreferrer">@junksidetm</a>
+								Enhanced by <a href="https://github.com/junksidetm" target="_blank" rel="noopener noreferrer">@mrdarksidetm</a>
 							</span>
 						</div>
 					</div>

@@ -6,7 +6,7 @@
     <a href="https://github.com/junksidetm/vector-drawable-nextjs"><img src="https://img.shields.io/badge/GitHub-Main-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Main" /></a>
     <a href="https://codeberg.org/mrdarksidetm/vector-drawable-nextjs"><img src="https://img.shields.io/badge/Codeberg-Mirror-2185d0?style=flat-square&logo=codeberg&logoColor=white" alt="Codeberg Mirror" /></a>
     <a href="https://gitlab.com/mrdarksidetm/vector-drawable-nextjs"><img src="https://img.shields.io/badge/GitLab-Mirror-fc6d26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab Mirror" /></a>
-    <a href="https://github.com/junksidetm/vector-drawable-nextjs/actions/workflows/deploy.yml"><img src="https://github.com/junksidetm/vector-drawable-nextjs/actions/workflows/deploy.yml/badge.svg" alt="Deploy to GitHub Pages" /></a>
+    <a href="https://github.com/mrdarksidetm/vector-drawable-nextjs/actions/workflows/deploy.yml"><img src="https://github.com/mrdarksidetm/vector-drawable-nextjs/actions/workflows/deploy.yml/badge.svg" alt="Deploy to GitHub Pages" /></a>
     <img src="https://img.shields.io/badge/Next.js-13.1.6-black?style=flat-square&logo=nextdotjs" alt="Next.js" />
     <img src="https://img.shields.io/badge/React-18.2.0-blue?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/CodeMirror-6-darkgreen?style=flat-square" alt="CodeMirror 6" />
@@ -18,7 +18,7 @@
 
 <div align="center">
   <a href="https://junksidetm.github.io/vector-drawable-nextjs/" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/junksidetm/assests/2059cd31ecfc7cd57fab1d30a4baa11810783b48/Images/badges/SVG%20-%20Version/Website%20Badge.svg" alt="Live Demo on GitHub Pages" width="300">
+    <img src="https://raw.githubusercontent.com/mrdarksidetm/assests/2059cd31ecfc7cd57fab1d30a4baa11810783b48/Images/badges/SVG%20-%20Version/Website%20Badge.svg" alt="Live Demo on GitHub Pages" width="300">
   </a>
 </div>
 
@@ -122,7 +122,7 @@ docker compose up -d
 
 ## 🌐 Source Mirrors
 
-- **Main (GitHub)**: [github.com/junksidetm/vector-drawable-nextjs](https://github.com/junksidetm/vector-drawable-nextjs)
+- **Main (GitHub)**: [github.com/mrdarksidetm/vector-drawable-nextjs](https://github.com/junksidetm/vector-drawable-nextjs)
 - **Mirror (Codeberg)**: [codeberg.org/mrdarksidetm/vector-drawable-nextjs](https://codeberg.org/mrdarksidetm/vector-drawable-nextjs)
 - **Mirror (GitLab)**: [gitlab.com/mrdarksidetm/vector-drawable-nextjs](https://gitlab.com/mrdarksidetm/vector-drawable-nextjs)
 - **Upstream Source**: [github.com/seanghay/vector-drawable-nextjs](https://github.com/seanghay/vector-drawable-nextjs)
@@ -137,7 +137,7 @@ MIT — See [LICENSE](LICENSE) for details.
 
 <div align="center">
 <a href="https://github.com/junksidetm/junksidetm.github.io">
-  <img src="https://raw.githubusercontent.com/junksidetm/assests/981a029b9f59b8ed581bbee9be318c86da52dcca/Images/Codium/Codium%20Banner/SVG/Codium%20-%20Banner%20Black.svg" width="360"></a>
+  <img src="https://raw.githubusercontent.com/mrdarksidetm/assests/981a029b9f59b8ed581bbee9be318c86da52dcca/Images/Codium/Codium%20Banner/SVG/Codium%20-%20Banner%20Black.svg" width="360"></a>
 <br><br>
 <sub>
 <p>This repository is a part of `"Codeium"`. A part of Darkside Studio.
